@@ -1,12 +1,13 @@
-modLoader="javafml"
-loaderVersion="[36,)"
-license="LGPL-v2.1"
+modLoader = "javafml"
+loaderVersion = "[36,)"
+#issueTrackerURL = ""
+license = "MIT"
 
 [[mods]]
-modId="arrowcollector"
-version="${file.jarVersion}"
-displayName="ArrowCollector"
-authors="Team Potato"
-description='''
-
+modId = "arrowcollector"
+version = "${version}"
+displayName = "ArrowCollector"
+authors = "Kall"
+description = '''
 '''
+#logoFile = ""

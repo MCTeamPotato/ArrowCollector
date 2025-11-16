@@ -1,9 +1,11 @@
 {
   "required": true,
-  "minVersion": "0.8",
-  "package": "com.teampotato.arrowcollector.mixin",
+  "package": "me.kall.arrowcollector.mixin",
   "compatibilityLevel": "JAVA_8",
-  "refmap": "arrowcollector.refmap.json",
+  "overwrites": {
+    "conformVisibility": false
+  },
+  "minVersion": "0.8",
   "injectors": {
     "defaultRequire": 1
   },
